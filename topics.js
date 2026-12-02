@@ -149,5 +149,15 @@ window.COURSE_TOPICS = [
       "Софт"
     ],
     "thumbnail": "assets/images/topic-performance.svg"
+  },
+  {
+    "slug": "17-launch-handover",
+    "title": "Запуск, управление и передача проекта",
+    "tags": [
+      "Теория",
+      "Практика",
+      "Софт"
+    ],
+    "thumbnail": "assets/images/topic-launch-handover.svg"
   }
 ];
