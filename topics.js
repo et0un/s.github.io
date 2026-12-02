@@ -119,5 +119,25 @@ window.COURSE_TOPICS = [
       "Практика"
     ],
     "thumbnail": "assets/images/topic-interfaces-sculpted.svg"
+  },
+  {
+    "slug": "14-programming-languages",
+    "title": "Языки программирования в средах разработки",
+    "tags": [
+      "Теория",
+      "Практика",
+      "Софт"
+    ],
+    "thumbnail": "assets/images/topic-code-sculpted.svg"
+  },
+  {
+    "slug": "15-spatial-output",
+    "title": "Вывод контента в пространство",
+    "tags": [
+      "Теория",
+      "Практика",
+      "Софт"
+    ],
+    "thumbnail": "assets/images/topic-protocols-sculpted.svg"
   }
 ];
