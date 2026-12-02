@@ -139,5 +139,15 @@ window.COURSE_TOPICS = [
       "Софт"
     ],
     "thumbnail": "assets/images/topic-protocols-sculpted.svg"
+  },
+  {
+    "slug": "16-performance-testing",
+    "title": "Производительность, тестирование и устойчивость",
+    "tags": [
+      "Теория",
+      "Практика",
+      "Софт"
+    ],
+    "thumbnail": "assets/images/topic-performance.svg"
   }
 ];
