@@ -139,18 +139,18 @@ window.COURSE_TOPICS = [
     "thumbnail": "assets/images/topic-protocols-sculpted.svg"
   },
   {
-    "slug": "16-performance-testing",
-    "title": "Производительность, тестирование и устойчивость",
+    "slug": "16-project-architecture",
+    "title": "Архитектура сложных проектов в TouchDesigner",
     "tags": [
       "Теория",
       "Практика",
-      "Софт"
+      "TouchDesigner"
     ],
-    "thumbnail": "assets/images/topic-performance.svg"
+    "thumbnail": "assets/images/topic-project-architecture.svg"
   },
   {
     "slug": "17-launch-handover",
-    "title": "Запуск, управление и передача проекта",
+    "title": "Подготовка интерактивного проекта к запуску и передаче",
     "tags": [
       "Теория",
       "Практика",
