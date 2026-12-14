@@ -85,7 +85,6 @@ window.COURSE_TOPICS = [
     "slug": "10-ai-mcp",
     "title": "Нейросети, компьютерное зрение и MCP в интерактивных проектах",
     "tags": [
-      "Актуально",
       "Теория"
     ],
     "thumbnail": "assets/images/topic-ai-mcp-sculpted.svg"
@@ -94,7 +93,6 @@ window.COURSE_TOPICS = [
     "slug": "11-data-sensors",
     "title": "Данные и датчики в интерактивных проектах",
     "tags": [
-      "Актуально",
       "Теория"
     ],
     "thumbnail": "assets/images/topic-data-sensors-sculpted.svg"
@@ -103,7 +101,6 @@ window.COURSE_TOPICS = [
     "slug": "12-materials",
     "title": "Создание материалов для интерактивного контента",
     "tags": [
-      "Актуально",
       "Теория",
       "Практика",
       "TouchDesigner"
@@ -114,7 +111,6 @@ window.COURSE_TOPICS = [
     "slug": "13-touchdesigner-interfaces",
     "title": "Создание интерфейсов для интерактивного контента",
     "tags": [
-      "Актуально",
       "Теория",
       "Практика"
     ],
@@ -124,6 +120,7 @@ window.COURSE_TOPICS = [
     "slug": "14-programming-languages",
     "title": "Языки программирования в средах разработки",
     "tags": [
+      "Актуально",
       "Теория",
       "Практика",
       "Софт"
@@ -134,6 +131,7 @@ window.COURSE_TOPICS = [
     "slug": "15-spatial-output",
     "title": "Вывод контента в пространство",
     "tags": [
+      "Актуально",
       "Теория",
       "Практика",
       "Софт"
