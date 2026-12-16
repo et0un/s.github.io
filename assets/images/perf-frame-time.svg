@@ -1,1 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420"><rect width="960" height="420" rx="14" fill="#141619"/><g fill="#ddd" font-family="Arial,sans-serif"><text x="35" y="42" font-size="25">Один длинный кадр нарушает равномерность</text><text x="35" y="76" font-size="17" fill="#b7bec8">Условные значения времени кадра, мс. Это не результаты теста.</text><rect x="90" y="284" width="38" height="36" rx="3" fill="#84a6b0"/><text x="90" y="272" font-size="16">12</text><rect x="155" y="281" width="38" height="39" rx="3" fill="#84a6b0"/><text x="155" y="269" font-size="16">13</text><rect x="220" y="284" width="38" height="36" rx="3" fill="#84a6b0"/><text x="220" y="272" font-size="16">12</text><rect x="285" y="278" width="38" height="42" rx="3" fill="#84a6b0"/><text x="285" y="266" font-size="16">14</text><rect x="350" y="281" width="38" height="39" rx="3" fill="#84a6b0"/><text x="350" y="269" font-size="16">13</text><rect x="415" y="284" width="38" height="36" rx="3" fill="#84a6b0"/><text x="415" y="272" font-size="16">12</text><rect x="480" y="104" width="38" height="216" rx="3" fill="#e6a56c"/><text x="480" y="92" font-size="16">72</text><rect x="545" y="281" width="38" height="39" rx="3" fill="#84a6b0"/><text x="545" y="269" font-size="16">13</text><rect x="610" y="284" width="38" height="36" rx="3" fill="#84a6b0"/><text x="610" y="272" font-size="16">12</text><rect x="675" y="278" width="38" height="42" rx="3" fill="#84a6b0"/><text x="675" y="266" font-size="16">14</text><rect x="740" y="284" width="38" height="36" rx="3" fill="#84a6b0"/><text x="740" y="272" font-size="16">12</text><rect x="805" y="281" width="38" height="39" rx="3" fill="#84a6b0"/><text x="805" y="269" font-size="16">13</text><path d="M65 270H900" stroke="#aaa" stroke-dasharray="6 6"/><text x="710" y="258" font-size="16">Бюджет 60 FPS ≈ 16.7 мс</text><path d="M65 320H900" stroke="#aaa"/><text x="65" y="355" font-size="17">Последовательность кадров →</text><text x="35" y="392" font-size="18">Большинство кадров быстрые, но кадр 72 мс может быть заметен как рывок.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">Время отдельных кадров и бюджет для 60 FPS</title>
+<desc id="desc">Двенадцать кадров: большинство занимает 12–14 миллисекунд, седьмой — 72. Пунктир отмечает бюджет 16,7 миллисекунды. Высота столбцов рассчитана по общей шкале от нуля.</desc>
+<rect width="1200" height="560" rx="16" fill="#141619"/>
+<g font-family="Arial,sans-serif" fill="#e8eaed">
+<text x="44" y="52" font-size="29">Один длинный кадр нарушает равномерность</text>
+<text x="44" y="87" font-size="19" fill="#b7bec8">Условные данные для объяснения, не результаты теста.</text>
+<text x="65" y="124" font-size="17" fill="#b7bec8">Время кадра, мс</text>
+<path d="M100 420.0H1150" stroke="#343940" stroke-width="1"/><text x="83" y="426.0" text-anchor="end" font-size="16" fill="#aab3bf">0</text>
+<path d="M100 355.0H1150" stroke="#343940" stroke-width="1"/><text x="83" y="361.0" text-anchor="end" font-size="16" fill="#aab3bf">20</text>
+<path d="M100 290.0H1150" stroke="#343940" stroke-width="1"/><text x="83" y="296.0" text-anchor="end" font-size="16" fill="#aab3bf">40</text>
+<path d="M100 225.0H1150" stroke="#343940" stroke-width="1"/><text x="83" y="231.0" text-anchor="end" font-size="16" fill="#aab3bf">60</text>
+<path d="M100 160.0H1150" stroke="#343940" stroke-width="1"/><text x="83" y="166.0" text-anchor="end" font-size="16" fill="#aab3bf">80</text>
+<rect x="127" y="381.0" width="46" height="39.0" rx="4" fill="#89b4c1"/>
+<text x="150" y="408" text-anchor="middle" font-size="17" font-weight="bold" fill="#17262d">12</text>
+<text x="150" y="447" text-anchor="middle" font-size="15" fill="#aab3bf">1</text>
+<rect x="212" y="377.75" width="46" height="42.25" rx="4" fill="#89b4c1"/>
+<text x="235" y="408" text-anchor="middle" font-size="17" font-weight="bold" fill="#17262d">13</text>
+<text x="235" y="447" text-anchor="middle" font-size="15" fill="#aab3bf">2</text>
+<rect x="297" y="381.0" width="46" height="39.0" rx="4" fill="#89b4c1"/>
+<text x="320" y="408" text-anchor="middle" font-size="17" font-weight="bold" fill="#17262d">12</text>
+<text x="320" y="447" text-anchor="middle" font-size="15" fill="#aab3bf">3</text>
+<rect x="382" y="374.5" width="46" height="45.5" rx="4" fill="#89b4c1"/>
+<text x="405" y="408" text-anchor="middle" font-size="17" font-weight="bold" fill="#17262d">14</text>
+<text x="405" y="447" text-anchor="middle" font-size="15" fill="#aab3bf">4</text>
+<rect x="467" y="377.75" width="46" height="42.25" rx="4" fill="#89b4c1"/>
+<text x="490" y="408" text-anchor="middle" font-size="17" font-weight="bold" fill="#17262d">13</text>
+<text x="490" y="447" text-anchor="middle" font-size="15" fill="#aab3bf">5</text>
+<rect x="552" y="381.0" width="46" height="39.0" rx="4" fill="#89b4c1"/>
+<text x="575" y="408" text-anchor="middle" font-size="17" font-weight="bold" fill="#17262d">12</text>
+<text x="575" y="447" text-anchor="middle" font-size="15" fill="#aab3bf">6</text>
+<rect x="637" y="186.0" width="46" height="234.0" rx="4" fill="#efa66c"/>
+<text x="660" y="173.0" text-anchor="middle" font-size="21" fill="#ffc994">72</text>
+<text x="660" y="447" text-anchor="middle" font-size="15" fill="#aab3bf">7</text>
+<rect x="722" y="377.75" width="46" height="42.25" rx="4" fill="#89b4c1"/>
+<text x="745" y="408" text-anchor="middle" font-size="17" font-weight="bold" fill="#17262d">13</text>
+<text x="745" y="447" text-anchor="middle" font-size="15" fill="#aab3bf">8</text>
+<rect x="807" y="381.0" width="46" height="39.0" rx="4" fill="#89b4c1"/>
+<text x="830" y="408" text-anchor="middle" font-size="17" font-weight="bold" fill="#17262d">12</text>
+<text x="830" y="447" text-anchor="middle" font-size="15" fill="#aab3bf">9</text>
+<rect x="892" y="374.5" width="46" height="45.5" rx="4" fill="#89b4c1"/>
+<text x="915" y="408" text-anchor="middle" font-size="17" font-weight="bold" fill="#17262d">14</text>
+<text x="915" y="447" text-anchor="middle" font-size="15" fill="#aab3bf">10</text>
+<rect x="977" y="381.0" width="46" height="39.0" rx="4" fill="#89b4c1"/>
+<text x="1000" y="408" text-anchor="middle" font-size="17" font-weight="bold" fill="#17262d">12</text>
+<text x="1000" y="447" text-anchor="middle" font-size="15" fill="#aab3bf">11</text>
+<rect x="1062" y="377.75" width="46" height="42.25" rx="4" fill="#89b4c1"/>
+<text x="1085" y="408" text-anchor="middle" font-size="17" font-weight="bold" fill="#17262d">13</text>
+<text x="1085" y="447" text-anchor="middle" font-size="15" fill="#aab3bf">12</text>
+<path d="M100 365.725H1150" stroke="#f3d09e" stroke-width="1.5" stroke-dasharray="7 6"/>
+<rect x="863" y="322" width="287" height="30" rx="5" fill="#29271f"/>
+<text x="1138" y="343" text-anchor="end" font-size="18" fill="#f3d09e">Бюджет 60 FPS ≈ 16,7 мс</text>
+<text x="100" y="478" font-size="17" fill="#b7bec8">Номер кадра →</text>
+<text x="44" y="523" font-size="20">Кадры 12–14 мс укладываются в бюджет. Пик 72 мс может восприниматься как рывок.</text>
+</g></svg>
